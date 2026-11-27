@@ -1,0 +1,25 @@
+US–INDIA MARKET PREDICTOR — ENHANCED BUILD: START HERE
+
+1. Extract this ZIP.
+2. In VS Code, open the INNER US_India_Market_Predictor folder (the folder containing app.py).
+3. Open Terminal > New Terminal.
+4. Install dependencies: py -m pip install -r requirements.txt
+5. Train/evaluate: py train_model.py
+6. Launch dashboard: py -m streamlit run app.py
+7. Open the localhost URL printed by Streamlit.
+
+If Streamlit is already running, press Ctrl+C before retraining and restart it afterward.
+
+WHAT IS NEW:
+- Improved EDA: feature distributions, UP/DOWN boxplots and feature-to-target correlation.
+- Model comparison chart and baseline interpretation.
+- Holdout ROC and precision–recall curves, plus rolling accuracy over time.
+- Predictor-only correlation heatmap.
+- Prediction Lab scenario presets and input explanations.
+- Low-separation prediction warning and probability-calibration disclaimer.
+- Evaluation report synchronized to the included training run.
+
+IMPORTANT:
+- The supplied historical dataset is used; no live market feed is connected.
+- Latest 20% is held out for final chronological evaluation.
+- This is an academic prototype, not financial advice.
